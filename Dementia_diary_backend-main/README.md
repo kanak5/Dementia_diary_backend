@@ -99,9 +99,6 @@ Feel free to open issues or pull requests if you’d like to help improve this p
 ---
 
 
-## ✨ Credits
 
-Made with ❤️ by [@agar-ikshit](https://github.com/agar-ikshit)
-Helping people with dementia rediscover happier days.
 
 
